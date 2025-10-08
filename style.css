@@ -1,0 +1,184 @@
+/* Lab 1 CSS: style.css */
+/* Author: Dev Narwal */
+/* Purpose: Styling for Personal Portfolio Website */
+
+/* ===== Google Font Import ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* ===== Global Styles ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* ===== Header & Navigation ===== */
+header {
+    background-color: #1e90ff; /* Primary color */
+    color: #fff;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    text-align: center;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #63b3ed; /* Hover color */
+}
+
+/* ===== Skip Link ===== */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: #1e90ff;
+    color: #fff;
+    padding: 8px;
+    z-index: 100;
+    transition: top 0.3s ease;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* ===== Hero Section ===== */
+#hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #63b3ed;
+    color: #fff;
+}
+
+#hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+/* ===== About Section ===== */
+#about {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#about img {
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+/* ===== Projects Section ===== */
+#projects {
+    padding: 60px 20px;
+    background-color: #e6f0ff;
+}
+
+#projects ul {
+    list-style: none;
+    padding: 0;
+}
+
+#projects li {
+    margin-bottom: 15px;
+}
+
+/* ===== Skills Section ===== */
+#skills {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#skills table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 60%;
+}
+
+#skills th, #skills td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+#skills tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* ===== Contact Section ===== */
+#contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#contact input, #contact textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#contact input[type="submit"] {
+    background-color: #1e90ff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    padding: 12px 25px;
+    font-size: 1rem;
+}
+
+#contact input[type="submit"]:hover {
+    background-color: #63b3ed;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #1e90ff;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* ===== Back to Top Link ===== */
+footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: #cce0ff;
+}
+
+/* ===== Section Separators ===== */
+section {
+    border-bottom: 1px solid #ccc;
+}
